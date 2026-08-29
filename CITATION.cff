@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated work."
+title: "Universal Criticality from a Gaussian Variational Theory"
+type: software
+authors:
+  - family-names: Khasseh
+    given-names: Reyhaneh
+  - family-names: "Ballar Trigueros"
+    given-names: Fabian
+  - family-names: Heyl
+    given-names: Markus
+  - family-names: Rajabpour
+    given-names: "M. A."

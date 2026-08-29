@@ -1,0 +1,2 @@
+alpha,L_min,L_max,n_sizes,observable,self_correlation_subtracted,h_c_R2,R2_max,beta_over_nu_R2,inv_nu_collapse,nu_collapse,beta_over_nu_collapse,collapse_cost,collapse_h_min,collapse_h_max
+2.5,100,900,17,full <m_x^2>,False,1.7585617844644832,0.9999956994909331,0.1709874384668775,0.9696193327774134,1.0313325716552733,0.1667433810583305,3.3018329653509034e-05,1.72,1.8

@@ -1,0 +1,12 @@
+Finite-size scaling: alpha=2.50
+================================
+sizes = [100, 150, 200, 250, 300, 350, 400, 450, 500, 550, 600, 650, 700, 750, 800, 850, 900]
+observable = full <m_x^2> (no 1/L subtraction)
+h_c (max R^2) = 1.758561784464
+max R^2 = 0.999995699491
+beta/nu (critical power law) = 0.170987438467
+beta/nu (collapse) = 0.166743381058
+1/nu (collapse) = 0.969619332777
+nu (collapse) = 1.031332571655
+collapse cost = 3.301832965351e-05
+collapse h window = [1.720, 1.800]

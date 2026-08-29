@@ -1,0 +1,19 @@
+alpha = 2.50
+number_of_sizes = 17
+L_min = 100
+L_max = 900
+
+Fit function:
+S_1(L/2) = A log(L/pi) + B + C/L
+c_eff = 3 A
+
+A = 0.154039574667
+A_error = 0.00101017301952
+B = 0.378105511868
+B_error = 0.00573083833636
+C = 2.3570142749
+C_error = 0.273775853004
+c_eff = 0.462118724
+c_eff_error = 0.00303051905855
+R2 = 0.999935223532
+RMS_residual = 0.000731245453252
